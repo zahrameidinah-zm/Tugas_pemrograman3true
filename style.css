@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f4e2d8, #ba5370);
+
+}
+#profile-card {
+  background-color: #fffaf7;
+  width: 420px;
+  padding: 35px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255, 182, 193, 0.3);
+
+}
+#profile-card img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  border: 3px solid #f3b6b6;
+
+}
+#profile-card h2 {
+  font-size: 1.9em;
+  margin-bottom: 10px;
+  color: #442c2e;
+}
+
+.bio {
+  font-size: 1em;
+  color: #6a4c4c;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.role {
+  font-size: 1.1em;
+  color: #c060a1;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  margin: 0 6px;
+  font-size: 1em;
+  font-weight: 500;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: #f78da7;
+}
+
+.btn-secondary {
+  background-color: #8ac6d1;
+}
+
+.btn-tertiary {
+  background-color: #c4a7e7;
+}
